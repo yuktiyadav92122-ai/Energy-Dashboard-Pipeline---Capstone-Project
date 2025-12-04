@@ -1,0 +1,105 @@
+2025-12-04 20:06:43,303 - INFO - ======================================================================
+2025-12-04 20:06:43,303 - INFO - STARTING ENERGY DASHBOARD PIPELINE
+2025-12-04 20:06:43,303 - INFO - ======================================================================
+2025-12-04 20:06:43,303 - INFO - 
+[TASK 1] Data Ingestion and Validation
+2025-12-04 20:06:43,303 - INFO - ----------------------------------------------------------------------
+2025-12-04 20:06:43,303 - INFO - Found 3 CSV files to process
+2025-12-04 20:06:43,310 - INFO - Processing: building_admin.csv
+2025-12-04 20:06:43,320 - ERROR - Error processing building_admin.csv: No columns to parse from file
+2025-12-04 20:06:43,320 - INFO - Processing: building_library.csv
+2025-12-04 20:06:43,321 - ERROR - Error processing building_library.csv: No columns to parse from file
+2025-12-04 20:06:43,323 - INFO - Processing: building_science.csv
+2025-12-04 20:06:43,323 - ERROR - Error processing building_science.csv: No columns to parse from file
+2025-12-04 20:06:43,323 - ERROR - No valid CSV files could be loaded
+2025-12-04 20:06:43,328 - WARNING - Invalid files encountered: ['data\\building_admin.csv', 'data\\building_library.csv', 'data\\building_science.csv']
+2025-12-04 20:06:43,328 - ERROR - No data to process. Exiting.
+2025-12-04 20:11:20,063 - INFO - ======================================================================
+2025-12-04 20:11:20,063 - INFO - STARTING ENERGY DASHBOARD PIPELINE
+2025-12-04 20:11:20,063 - INFO - ======================================================================
+2025-12-04 20:11:20,063 - INFO - 
+[TASK 1] Data Ingestion and Validation
+2025-12-04 20:11:20,063 - INFO - ----------------------------------------------------------------------
+2025-12-04 20:11:20,063 - INFO - Found 3 CSV files to process
+2025-12-04 20:11:20,063 - INFO - Processing: building_admin.csv
+2025-12-04 20:11:20,063 - ERROR - Error processing building_admin.csv: No columns to parse from file
+2025-12-04 20:11:20,063 - INFO - Processing: building_library.csv
+2025-12-04 20:11:20,063 - ERROR - Error processing building_library.csv: No columns to parse from file
+2025-12-04 20:11:20,063 - INFO - Processing: building_science.csv
+2025-12-04 20:11:20,063 - ERROR - Error processing building_science.csv: No columns to parse from file
+2025-12-04 20:11:20,063 - ERROR - No valid CSV files could be loaded
+2025-12-04 20:11:20,063 - WARNING - Invalid files encountered: ['data\\building_admin.csv', 'data\\building_library.csv', 'data\\building_science.csv']
+2025-12-04 20:11:20,063 - ERROR - No data to process. Exiting.
+2025-12-04 20:12:00,577 - INFO - ======================================================================
+2025-12-04 20:12:00,577 - INFO - STARTING ENERGY DASHBOARD PIPELINE
+2025-12-04 20:12:00,577 - INFO - ======================================================================
+2025-12-04 20:12:00,577 - INFO - 
+[TASK 1] Data Ingestion and Validation
+2025-12-04 20:12:00,577 - INFO - ----------------------------------------------------------------------
+2025-12-04 20:12:00,577 - INFO - Found 3 CSV files to process
+2025-12-04 20:12:00,577 - INFO - Processing: building_admin.csv
+2025-12-04 20:12:00,590 - ERROR - Error processing building_admin.csv: No columns to parse from file
+2025-12-04 20:12:00,590 - INFO - Processing: building_library.csv
+2025-12-04 20:12:00,590 - ERROR - Error processing building_library.csv: No columns to parse from file
+2025-12-04 20:12:00,590 - INFO - Processing: building_science.csv
+2025-12-04 20:12:00,590 - ERROR - Error processing building_science.csv: No columns to parse from file
+2025-12-04 20:12:00,590 - ERROR - No valid CSV files could be loaded
+2025-12-04 20:12:00,594 - WARNING - Invalid files encountered: ['data\\building_admin.csv', 'data\\building_library.csv', 'data\\building_science.csv']
+2025-12-04 20:12:00,594 - ERROR - No data to process. Exiting.
+2025-12-04 20:22:39,469 - INFO - ======================================================================
+2025-12-04 20:22:39,469 - INFO - STARTING ENERGY DASHBOARD PIPELINE
+2025-12-04 20:22:39,469 - INFO - ======================================================================
+2025-12-04 20:22:39,469 - INFO - 
+[TASK 1] Data Ingestion and Validation
+2025-12-04 20:22:39,469 - INFO - ----------------------------------------------------------------------
+2025-12-04 20:22:39,469 - INFO - Found 3 CSV files to process
+2025-12-04 20:22:39,469 - INFO - Processing: building_admin.csv
+2025-12-04 20:22:39,500 - INFO - Successfully loaded 28 records from building_admin.csv
+2025-12-04 20:22:39,500 - INFO - Processing: building_library.csv
+2025-12-04 20:22:39,502 - INFO - Successfully loaded 28 records from building_library.csv
+2025-12-04 20:22:39,503 - INFO - Processing: building_science.csv
+2025-12-04 20:22:39,504 - INFO - Successfully loaded 28 records from building_science.csv
+2025-12-04 20:22:39,507 - INFO - Combined dataframe created with 84 total records
+2025-12-04 20:22:39,508 - INFO - 
+[TASK 2] Core Aggregation Logic
+2025-12-04 20:22:39,508 - INFO - ----------------------------------------------------------------------
+2025-12-04 20:22:39,517 - INFO - Calculated daily totals for 7 days
+2025-12-04 20:22:39,525 - INFO - Calculated weekly aggregates for 2 weeks
+2025-12-04 20:22:39,531 - INFO - Building-wise summary created for 3 buildings
+2025-12-04 20:22:39,531 - INFO - 
+Daily Totals Sample:
+2025-12-04 20:22:39,531 - INFO -          date  daily_kwh
+0  2024-11-01     2872.5
+1  2024-11-02     2943.8
+2  2024-11-03     2876.2
+3  2024-11-04     2969.8
+4  2024-11-05     3050.5
+2025-12-04 20:22:39,550 - INFO - 
+Building Summary:
+2025-12-04 20:22:39,550 - INFO -   building  mean_consumption  min_consumption  max_consumption  total_consumption  reading_count
+0    admin        234.935714            145.2            345.2             6578.2             28
+1  library        151.032143             92.5            228.5             4228.9             28
+2  science        361.114286            245.2            505.2            10111.2             28
+2025-12-04 20:22:39,560 - INFO - 
+[TASK 3] Object-Oriented Modeling
+2025-12-04 20:22:39,561 - INFO - ----------------------------------------------------------------------
+2025-12-04 20:22:39,565 - INFO - BuildingManager populated with 3 buildings
+2025-12-04 20:22:39,566 - INFO - 
+[TASK 4] Visual Output with Matplotlib
+2025-12-04 20:22:39,568 - INFO - ----------------------------------------------------------------------
+2025-12-04 20:22:41,113 - INFO - Dashboard saved to output/dashboard.png
+2025-12-04 20:22:41,131 - INFO - 
+[TASK 5] Persistence and Executive Summary
+2025-12-04 20:22:41,131 - INFO - ----------------------------------------------------------------------
+2025-12-04 20:22:41,153 - INFO - Cleaned data exported to output/cleaned_energy_data.csv
+2025-12-04 20:22:41,157 - INFO - Building summary exported to output/building_summary.csv
+2025-12-04 20:22:41,164 - INFO - Executive summary saved to output/summary.txt
+2025-12-04 20:22:41,165 - INFO - 
+======================================================================
+2025-12-04 20:22:41,165 - INFO - ENERGY DASHBOARD PIPELINE COMPLETED SUCCESSFULLY
+2025-12-04 20:22:41,165 - INFO - ======================================================================
+2025-12-04 20:22:41,165 - INFO - Output files generated:
+2025-12-04 20:22:41,166 - INFO -   - output/dashboard.png (visualization)
+2025-12-04 20:22:41,166 - INFO -   - output/cleaned_energy_data.csv (processed data)
+2025-12-04 20:22:41,166 - INFO -   - output/building_summary.csv (summary statistics)
+2025-12-04 20:22:41,166 - INFO -   - output/summary.txt (executive report)
